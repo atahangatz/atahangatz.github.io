@@ -17,7 +17,7 @@ Key facts:
 
 ## Common questions
 
-- **Why does Unity, Unreal or glTF show more vertices than Blender?** Blender stores one vertex for each corner position. A game engine needs one for every different normal, UV and colour that meets at a corner, so it splits vertices along UV seams, sharp edges and flat-shaded faces. The default cube is 8 vertices in Blender and 24 in any engine.
+- **Why does Unity, Unreal or glTF show more vertices than Blender?** Blender stores one vertex for each corner position. A game engine needs one for every different normal, UV and colour that meets at a corner, so it splits vertices along UV seams, sharp edges and flat-shaded faces. The default cube is 8 vertices in Blender and 24 in any engine. Every cause, and how to keep the count down: [Why Blender says 8 and Unity says 24](https://duckinitiative.com/polygraph/vertex-count/).
 - **How can I see the engine's vertex count without exporting?** Polygraph shows it in the Polygraph tab of the 3D Viewport's Sidebar, counted the way glTF, Unity or Unreal Engine (Nanite off) imports, and the Active Object panel breaks the count down by cause. Engine counts are in every edition, Free included.
 - **Does the count update while I model?** In Free from Gumroad, Pro and Studio, yes: the engine count and the verdict update as you edit, so you see what a modifier, a seam or a sharp edge costs the moment you change it. The Free build on extensions.blender.org counts when you press Count Scene, and again on Refresh.
 - **What does Pro add over Free?** Pro ($19, one person) has all 32 budgets instead of 5, every Where to Cut suggestion instead of the top three, What If (what a change would save before you make it), edit receipts, snapshots and Compare, In Camera and Pixel Preview (the model at the size the player sees it), every heatmap mode, and JSON, CSV and Markdown reports. Studio ($249, five seats) adds the command line check with JUnit results, a Python API, team budget folders and your name on reports.
@@ -30,11 +30,13 @@ Key facts:
 - **Does Polygraph reduce the polycount for me?** No. It doesn't decimate or retopologise. Where to Cut lists the changes that would save the most, and What If (Pro) shows what a change would save before you make it.
 - **Which Blender versions does it support?** Blender 4.2 and later, on Windows, macOS and Linux.
 
-All 32 budgets, each with its limits and the page they come from: [Budgets](https://duckinitiative.com/polygraph/#budgets).
+All 32 budgets grouped by platform, each with its limits and the page they come from: [Polycount budgets by platform](https://duckinitiative.com/polygraph/budgets/).
 
 ## Polygraph
 
 - [Polygraph guide](https://duckinitiative.com/polygraph/): installing it, every panel, engine counts, the 32 budgets and their sources, the 21 mesh checks, Where to Cut, What If, reports, the command line check and the Python API.
+- [Why Blender says 8 and Unity says 24](https://duckinitiative.com/polygraph/vertex-count/): why Unity, Unreal, Godot and glTF count more vertices than Blender, what splits a vertex (hard edges, UV seams, colours, mirrored UVs, material borders) and how to keep the count down.
+- [Polycount budgets by platform](https://duckinitiative.com/polygraph/budgets/): triangle, vertex and draw call limits for Meta Quest, VRChat, Roblox, Fortnite UEFN, visionOS, Second Life, The Sims 4 and more, each with its source and the date it was checked.
 - [Editions compared](https://duckinitiative.com/polygraph/#editions): what Free, Pro and Studio each include, feature by feature.
 - [Licence and terms](https://duckinitiative.com/polygraph/license/): the GPL code, what a purchase covers, how seats are counted, updates and the 2.0 upgrade.
 - [Refunds](https://duckinitiative.com/polygraph/refunds/): 30 days from purchase; what is covered and how to ask.
