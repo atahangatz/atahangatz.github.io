@@ -6,18 +6,18 @@
      data-after text and the store buttons open. polygraph/pg.js keeps the same moment, so change both together.
      Superhive publishes the listing by itself at 9am Central; its buttons wait ten more minutes, so a slow publish
      never sends anyone to a missing page. Blender Extensions goes live when its review passes, not on a date:
-     set EXTENSIONS_LIVE to true once https://extensions.blender.org/add-ons/polygraph/ opens for everyone. */
+     set EXTENSIONS_LIVE to true once https://extensions.blender.org/add-ons/polygraph/ opens for everyone; its buttons open at once, before launch too. */
   var LAUNCH = Date.UTC(2026, 11, 8, 15), SUPERHIVE_OPENS = LAUNCH + 10 * 60 * 1000, EXTENSIONS_LIVE = true;
   var now = Date.now(), launched = now >= LAUNCH;
   if (launched) {
     [].forEach.call(document.querySelectorAll('[data-after]'), function (el) { el.textContent = el.getAttribute('data-after'); });
   }
 
-  /* Before launch a store link leads to the email sign-up under "Polygraph comes out on December 8" on the home page.
+  /* Before launch a store link leads to the email sign-up under "Polygraph Pro comes out on December 8" on the home page.
      After launch a store that isn't open yet loses its button for now; the Gumroad button beside it sells the same edition. */
   [].forEach.call(document.querySelectorAll('a[href*="gumroad.com/l/"], a[href*="superhivemarket.com/products/"], a[href*="extensions.blender.org/add-ons/"]'), function (a) {
     var h = a.href;
-    var open = h.indexOf('extensions.blender.org') > -1 ? launched && EXTENSIONS_LIVE : h.indexOf('superhivemarket.com') > -1 ? now >= SUPERHIVE_OPENS : launched;
+    var open = h.indexOf('extensions.blender.org') > -1 ? EXTENSIONS_LIVE : h.indexOf('superhivemarket.com') > -1 ? now >= SUPERHIVE_OPENS : launched;
     if (open) return;
     if (launched) { a.style.display = 'none'; return; }
     a.setAttribute('href', '/#news');
