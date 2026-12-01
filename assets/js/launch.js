@@ -7,7 +7,7 @@
      Superhive publishes the listing by itself at 9am Central; its buttons wait ten more minutes, so a slow publish
      never sends anyone to a missing page. Blender Extensions goes live when its review passes, not on a date:
      set EXTENSIONS_LIVE to true once https://extensions.blender.org/add-ons/polygraph/ opens for everyone. */
-  var LAUNCH = Date.UTC(2026, 11, 8, 15), SUPERHIVE_OPENS = LAUNCH + 10 * 60 * 1000, EXTENSIONS_LIVE = false;
+  var LAUNCH = Date.UTC(2026, 11, 8, 15), SUPERHIVE_OPENS = LAUNCH + 10 * 60 * 1000, EXTENSIONS_LIVE = true;
   var now = Date.now(), launched = now >= LAUNCH;
   if (launched) {
     [].forEach.call(document.querySelectorAll('[data-after]'), function (el) { el.textContent = el.getAttribute('data-after'); });
