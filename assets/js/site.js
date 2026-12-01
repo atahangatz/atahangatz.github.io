@@ -109,7 +109,7 @@
     var seen = false; try { seen = sessionStorage.getItem('duck.note') === 'x'; } catch (e) {}
     if (body.hasAttribute('data-notify') && !seen) {
       var note = el('aside', 'note', (window.DuckSVG ? '<span class="note-duck"><span class="dk-in">' + window.DuckSVG() + '</span></span>' : '') +
-        '<img src="' + B + 'polygraph-app-icon.svg" alt=""><div><b>New tape at Waddle</b><p data-after="Polygraph, our first Blender add-on, is out now.">Polygraph, our first Blender add-on, comes out on December 8.</p><a href="addons.html" data-ch>Watch it ▶</a></div><button class="x" type="button" aria-label="Dismiss">✕</button>');
+        '<img src="' + B + 'polygraph-app-icon.svg" alt=""><div><b>New tape at Waddle</b><p data-after="Polygraph, our first Blender add-on, is out now.">Polygraph, our first Blender add-on, is out now for free. Pro follows on December 8.</p><a href="addons.html" data-ch>Watch it ▶</a></div><button class="x" type="button" aria-label="Dismiss">✕</button>');
       note.setAttribute('aria-label', 'New product');
       body.appendChild(note);
       $('.x', note).addEventListener('click', function () { note.remove(); try { sessionStorage.setItem('duck.note', 'x'); } catch (e) {} });
