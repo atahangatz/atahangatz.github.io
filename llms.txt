@@ -8,7 +8,7 @@ Key facts:
 - Polygraph 1.0 comes out on December 8, 2026, at 18:00 Istanbul time (15:00 UTC). It runs on Blender 4.2 and later, on Windows, macOS and Linux.
 - Blender counts the vertices it stores. glTF, Unity and Unreal Engine count them after splitting every UV seam and sharp edge. The default cube is 8 vertices in Blender and 24 in any engine. Polygraph counts the way each engine imports.
 - Editions: Free; Pro for one person, $19; Studio for a team of five, $249. Pro and Studio go to $25 and $329 on January 12, 2027, when 2.0 comes out. 2.0 is free for everyone who owns 1.x.
-- Free is on extensions.blender.org and Gumroad. Pro and Studio are on Superhive and Gumroad.
+- Free is on extensions.blender.org and Gumroad. Pro and Studio are on Gumroad and Superhive.
 - How the count updates depends on the build. Free from Gumroad, Pro and Studio count live: the engine count and the budget verdict follow every edit. The Free build on extensions.blender.org counts when you press Count Scene, and again when you press Refresh. For a count that keeps up while you model, get Free from Gumroad, or Pro.
 - 32 budgets ship with Pro and Studio and 5 with Free (Meta Quest, VRChat, Roblox, Fortnite UEFN, visionOS and more). 26 of them cite the page their limits come from. There are 21 mesh checks in every edition.
 - Every edition is licensed GPL-3.0-or-later and can be used for paid work. There is no account and no licence key, and Polygraph works offline.
@@ -46,7 +46,7 @@ All 32 budgets grouped by platform, each with its limits and the page they come 
 
 - [Home](https://duckinitiative.com/): the studio, Polygraph in short, and the email sign-up for release news.
 - [Blender add-ons](https://duckinitiative.com/addons.html): Polygraph's editions and prices, and the add-ons that are coming.
-- [Waddle](https://duckinitiative.com/waddle.html): the shop label. Add-ons are listed as "Waddle by Duck Initiative" on Blender Extensions, Superhive and Gumroad.
+- [Waddle](https://duckinitiative.com/waddle.html): the shop label. Add-ons are listed as "Waddle by Duck Initiative" on Blender Extensions, Gumroad and Superhive.
 
 ## Contact
 
