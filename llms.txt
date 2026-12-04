@@ -43,6 +43,28 @@ All 32 budgets grouped by platform, each with its limits and the page they come 
 - [Refunds](https://duckinitiative.com/polygraph/refunds/): 30 days from purchase; what is covered and how to ask.
 - [Press kit](https://duckinitiative.com/polygraph/press/): the short description, a fact table, screenshots, clips and logos, free to use in coverage.
 
+## In other languages
+
+The vertex count explainer and the budgets page, translated. Platform and Blender names stay in English.
+
+- Bahasa Indonesia: [Kenapa Blender bilang 8, tapi Unity 24?](https://duckinitiative.com/polygraph/id/vertex-count/), [Budget poligon per platform](https://duckinitiative.com/polygraph/id/budgets/)
+- Čeština: [Blender ukazuje 8, Unity 24. Jak je to možné?](https://duckinitiative.com/polygraph/cs/vertex-count/), [Polygonové rozpočty podle platforem](https://duckinitiative.com/polygraph/cs/budgets/)
+- Deutsch: [Warum Blender 8 sagt und Unity 24](https://duckinitiative.com/polygraph/de/vertex-count/), [Polycount-Budgets nach Plattform](https://duckinitiative.com/polygraph/de/budgets/)
+- Español: [Blender dice 8, Unity dice 24. ¿Por qué?](https://duckinitiative.com/polygraph/es/vertex-count/), [Presupuestos de polígonos por plataforma](https://duckinitiative.com/polygraph/es/budgets/)
+- Français: [Blender dit 8, Unity dit 24 : pourquoi ?](https://duckinitiative.com/polygraph/fr/vertex-count/), [Budgets de polygones par plateforme](https://duckinitiative.com/polygraph/fr/budgets/)
+- Italiano: [Blender dice 8, Unity dice 24. Perché?](https://duckinitiative.com/polygraph/it/vertex-count/), [Budget di poligoni per piattaforma](https://duckinitiative.com/polygraph/it/budgets/)
+- Nederlands: [Blender zegt 8, Unity zegt 24. Hoe kan dat?](https://duckinitiative.com/polygraph/nl/vertex-count/), [Polycount-budgetten per platform](https://duckinitiative.com/polygraph/nl/budgets/)
+- Polski: [Blender pokazuje 8, a Unity 24. Skąd ta różnica?](https://duckinitiative.com/polygraph/pl/vertex-count/), [Budżety poligonów w podziale na platformy](https://duckinitiative.com/polygraph/pl/budgets/)
+- Português (Brasil): [O Blender diz 8, o Unity diz 24. Por quê?](https://duckinitiative.com/polygraph/pt-BR/vertex-count/), [Orçamentos de polígonos por plataforma](https://duckinitiative.com/polygraph/pt-BR/budgets/)
+- Tiếng Việt: [Blender báo 8, Unity báo 24. Tại sao vậy?](https://duckinitiative.com/polygraph/vi/vertex-count/), [Budget polygon theo nền tảng](https://duckinitiative.com/polygraph/vi/budgets/)
+- Türkçe: [Blender 8 diyor, Unity 24. Neden?](https://duckinitiative.com/polygraph/tr/vertex-count/), [Platformlara göre poligon bütçeleri](https://duckinitiative.com/polygraph/tr/budgets/)
+- Русский: [Почему в Blender 8, а в Unity 24](https://duckinitiative.com/polygraph/ru/vertex-count/), [Бюджеты полигонов по платформам](https://duckinitiative.com/polygraph/ru/budgets/)
+- Українська: [Чому в Blender 8, а в Unity 24](https://duckinitiative.com/polygraph/uk/vertex-count/), [Бюджети полігонів за платформами](https://duckinitiative.com/polygraph/uk/budgets/)
+- 日本語: [Blenderでは8、Unityでは24。頂点数が違うのはなぜ？](https://duckinitiative.com/polygraph/ja/vertex-count/), [プラットフォーム別ポリゴンバジェット](https://duckinitiative.com/polygraph/ja/budgets/)
+- 한국어: [Blender는 8개, Unity는 24개? 버텍스 수가 다른 이유](https://duckinitiative.com/polygraph/ko/vertex-count/), [플랫폼별 폴리곤 버짓](https://duckinitiative.com/polygraph/ko/budgets/)
+- 简体中文: [Blender 里是 8，Unity 里是 24：顶点数为什么对不上？](https://duckinitiative.com/polygraph/zh-Hans/vertex-count/), [各平台面数预算](https://duckinitiative.com/polygraph/zh-Hans/budgets/)
+- 繁體中文: [Blender 裡是 8，Unity 裡是 24：頂點數為什麼對不上？](https://duckinitiative.com/polygraph/zh-Hant/vertex-count/), [各平台面數預算](https://duckinitiative.com/polygraph/zh-Hant/budgets/)
+
 ## Error library
 
 Error messages people hit taking Blender models into game engines and other tools, each quoted word for word with what it means and a fix tested in Blender 4.2 LTS and 5.3.
