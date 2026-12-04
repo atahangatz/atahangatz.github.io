@@ -17,10 +17,13 @@
   <url><loc>https://duckinitiative.com/polygraph/errors/no-smoothing-group-information-was-found/</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
   <url><loc>https://duckinitiative.com/polygraph/errors/node-with-a-skinned-mesh-is-not-root/</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
   <url><loc>https://duckinitiative.com/polygraph/errors/roblox-model-mesh-triangle-count-is-higher-than-the-maximum-supported-value/</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
+  <url><loc>https://duckinitiative.com/polygraph/errors/roblox-studio-number-of-triangles-is-greater-than-20000/</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
   <url><loc>https://duckinitiative.com/polygraph/errors/second-life-level-of-detail-has-too-many-vertices/</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
   <url><loc>https://duckinitiative.com/polygraph/errors/second-life-material-of-model-is-not-a-subset-of-reference-model/</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
   <url><loc>https://duckinitiative.com/polygraph/errors/there-are-more-than-4-joint-vertex-influences/</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
   <url><loc>https://duckinitiative.com/polygraph/errors/this-object-may-be-unused/</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
+  <url><loc>https://duckinitiative.com/polygraph/errors/unity-convex-mesh-maximum-polygons-limit-256/</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
+  <url><loc>https://duckinitiative.com/polygraph/errors/unity-mesh-larger-than-65k-vertices-16-bit-index-format/</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
   <url><loc>https://duckinitiative.com/polygraph/errors/unreal-has-some-nearly-zero-tangents/</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
   <url><loc>https://duckinitiative.com/polygraph/errors/vrchat-this-avatar-has-too-many-triangles/</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
   <url><loc>https://duckinitiative.com/polygraph/errors/vrchat-this-avatar-will-be-blocked-by-default-due-to-performance/</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>

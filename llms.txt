@@ -37,7 +37,7 @@ All 32 budgets grouped by platform, each with its limits and the page they come 
 - [Polygraph guide](https://duckinitiative.com/polygraph/): installing it, every panel, engine counts, the 32 budgets and their sources, the 21 mesh checks, Where to Cut, What If, reports, the command line check and the Python API.
 - [Why Blender says 8 and Unity says 24](https://duckinitiative.com/polygraph/vertex-count/): why Unity, Unreal, Godot and glTF count more vertices than Blender, what splits a vertex (hard edges, UV seams, colours, mirrored UVs, material borders) and how to keep the count down.
 - [Polycount budgets by platform](https://duckinitiative.com/polygraph/budgets/): triangle, vertex and draw call limits for Meta Quest, VRChat, Roblox, Fortnite UEFN, visionOS, Second Life, The Sims 4 and more, each with its source and the date it was checked.
-- [Blender export error library](https://duckinitiative.com/polygraph/errors/): exact error messages from Unreal Engine, Roblox, VRChat, Second Life, glTF and Blender itself, each with what it means and a tested fix.
+- [Blender export error library](https://duckinitiative.com/polygraph/errors/): exact error messages from Unity, Unreal Engine, Roblox, VRChat, Second Life, glTF and Blender itself, each with what it means and a tested fix.
 - [Editions compared](https://duckinitiative.com/polygraph/#editions): what Free, Pro and Studio each include, feature by feature.
 - [Licence and terms](https://duckinitiative.com/polygraph/license/): the GPL code, what a purchase covers, how seats are counted, updates and the 2.0 upgrade.
 - [Refunds](https://duckinitiative.com/polygraph/refunds/): 30 days from purchase; what is covered and how to ask.
@@ -48,9 +48,12 @@ All 32 budgets grouped by platform, each with its limits and the page they come 
 Error messages people hit taking Blender models into game engines and other tools, each quoted word for word with what it means and a fix tested in Blender 4.2 LTS and 5.3.
 
 - [Blender export error library](https://duckinitiative.com/polygraph/errors/): every error in the library, grouped by tool.
+- [Unity: "Mesh was larger than 65k vertices but uses 16 bit index format"](https://duckinitiative.com/polygraph/errors/unity-mesh-larger-than-65k-vertices-16-bit-index-format/)
+- [Unity: "Couldn't create a Convex Mesh from source mesh, within the maximum polygons limit (256)"](https://duckinitiative.com/polygraph/errors/unity-convex-mesh-maximum-polygons-limit-256/)
 - [Unreal Engine: "No smoothing group information was found"](https://duckinitiative.com/polygraph/errors/no-smoothing-group-information-was-found/)
 - [Unreal Engine: "Lightmap UV are overlapping by X%"](https://duckinitiative.com/polygraph/errors/lightmap-uv-are-overlapping-by/)
 - [Unreal Engine: "Has some nearly zero tangents (or bi-normals)"](https://duckinitiative.com/polygraph/errors/unreal-has-some-nearly-zero-tangents/)
+- [Roblox Studio: "The number of triangles is greater than 20,000"](https://duckinitiative.com/polygraph/errors/roblox-studio-number-of-triangles-is-greater-than-20000/)
 - [Roblox: "Model mesh triangle count is higher than the maximum supported value."](https://duckinitiative.com/polygraph/errors/roblox-model-mesh-triangle-count-is-higher-than-the-maximum-supported-value/)
 - [VRChat SDK: "This avatar has too many triangles"](https://duckinitiative.com/polygraph/errors/vrchat-this-avatar-has-too-many-triangles/)
 - [VRChat SDK: "This avatar will be blocked by default due to performance"](https://duckinitiative.com/polygraph/errors/vrchat-this-avatar-will-be-blocked-by-default-due-to-performance/)
