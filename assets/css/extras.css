@@ -57,6 +57,9 @@
 .bar-menu span { color: #DDE0FF; }
 .bar-menu span small { color: #DDE0FF; }
 .bar-menu hr { border: 0; border-top: 2px solid rgba(255, 255, 255, .25); margin: 6px 0; }
+.bar-menu a.sub { position: relative; margin-top: -6px; padding: 10px 16px 13px 46px; font-size: 15px; }
+.bar-menu a.sub::before { content: ""; position: absolute; left: 22px; top: 0; width: 12px; height: 50%; border-left: 2px solid rgba(255, 255, 255, .5); border-bottom: 2px solid rgba(255, 255, 255, .5); }
+.bar-menu a.sub:hover::before, .bar-menu a.sub:focus-visible::before { border-color: var(--water); }
 @media (max-width: 900px) { .bar-lcd { display: none; } .bar-nav { margin-left: auto; } }
 @media (max-width: 560px) { .bar { height: 60px; } .bar-home .word { display: none; } .bar-btn { padding: 0 12px; height: 42px; } .bar-btn.waddle small { display: none; } }
 
