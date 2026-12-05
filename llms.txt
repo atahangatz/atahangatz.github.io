@@ -5,7 +5,7 @@
 Key facts:
 
 - The name is Polygraph, by Waddle by Duck Initiative. It is a Blender add-on and is not related to other software called PolyGraph.
-- Polygraph 1.1 is out now as Free on extensions.blender.org. Pro and Studio come out on December 8, 2026, at 18:00 Istanbul time (15:00 UTC), also at 1.1. It runs on Blender 4.2 and later, on Windows, macOS and Linux.
+- Polygraph 1.1.1 is out now as Free on extensions.blender.org. Pro and Studio come out on December 8, 2026, at 18:00 Istanbul time (15:00 UTC), also at 1.1. It runs on Blender 4.2 and later, on Windows, macOS and Linux.
 - Blender counts the vertices it stores. glTF, Unity and Unreal Engine count them after splitting every UV seam and sharp edge. The default cube is 8 vertices in Blender and 24 in any engine. Polygraph counts the way each engine imports.
 - Editions: Free; Pro for one person, $19; Studio for a team of five, $249, or for ten, $494. Teams past ten add extra seats on Gumroad at $49 each. On January 12, 2027, when 2.0 comes out, Pro goes to $25, and Studio to $329 for five or $574 for ten. 2.0 is free for everyone who owns 1.x.
 - Free is on extensions.blender.org and Gumroad. Pro and Studio are on Gumroad and Superhive. Blender Extensions only lists free add-ons, so the build there is always the Free edition; Pro and Studio are never on extensions.blender.org.
