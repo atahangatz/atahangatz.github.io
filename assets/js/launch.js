@@ -50,6 +50,7 @@
     demo.classList.toggle('split', split);
     label.textContent = split ? 'Vertices in ' + engine : 'Vertices';
     count.textContent = split ? '24' : '8';
+    var nd = demo.querySelector('[data-needle]'); if (nd && nd._set) nd._set(split ? 24 : 8);
     note.textContent = split ? 'Hard edges and UV seams add 16 vertices: every corner is three corners now.' : 'One vertex per corner. This is the number Blender shows you.';
   });
 })();

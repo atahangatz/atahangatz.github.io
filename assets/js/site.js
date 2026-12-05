@@ -114,6 +114,34 @@
       body.appendChild(note);
       $('.x', note).addEventListener('click', function () { note.remove(); try { sessionStorage.setItem('duck.note', 'x'); } catch (e) {} });
     }
+
+    /* Newsletter note: comes in once the visitor reaches the shop, never while the Polygraph note is up,
+       and steps aside near the signup form. Closed: back in 30 days. Signed up: never again. */
+    (function () {
+      var trig = $('#waddle'), form0 = $('#news'), later = false;
+      try { var nv = localStorage.getItem('duck.news'); later = nv === 'joined' || (!!nv && Date.now() - Number(nv) < 2592e6); } catch (e) {}
+      if (!trig || !form0 || later || !('IntersectionObserver' in window)) return;
+      var pop = el('aside', 'note news', (window.DuckSVG ? '<span class="note-duck"><span class="dk-in">' + window.DuckSVG() + '</span></span>' : '') +
+        '<div><b>Stay tuned</b><form action="https://buttondown.com/api/emails/embed-subscribe/duckinitiative" method="post">' +
+        '<label for="pop-email">Get an email when we ship something new</label><div class="row">' +
+        '<input type="email" id="pop-email" name="email" required autocomplete="email" spellcheck="false" placeholder="you@example.com">' +
+        '<input type="hidden" name="embed" value="1"><input type="hidden" name="utm_source" value="duckinitiative.com"><input type="hidden" name="utm_medium" value="website"><input type="hidden" name="utm_campaign" value="landing-popup">' +
+        '<button class="btn" type="submit">Sign up</button></div></form>' +
+        '<p class="fine">Only release news and platform limit changes, a few times a year. <a href="#privacy">Where your address goes</a></p></div>' +
+        '<button class="x" type="button" aria-label="Close">✕</button>');
+      pop.setAttribute('aria-label', 'Newsletter');
+      body.appendChild(pop);
+      var met = false, near = false;
+      function show() {
+        var n = $('.note:not(.news)'), other = n && getComputedStyle(n).visibility !== 'hidden';
+        pop.classList.toggle('on', met && !near && !other);
+      }
+      new IntersectionObserver(function (es) { if (es[0].isIntersecting) { met = true; show(); } }, { threshold: 0.25 }).observe(trig);
+      new IntersectionObserver(function (es) { near = es[0].isIntersecting || es[0].boundingClientRect.top < 0; show(); }).observe(form0);
+      $('.x', pop).addEventListener('click', function () { pop.remove(); try { localStorage.setItem('duck.news', String(Date.now())); } catch (e) {} });
+      $('form', pop).addEventListener('submit', function () { try { localStorage.setItem('duck.news', 'joined'); } catch (e) {} });
+      $('.fine a', pop).addEventListener('click', function () { pop.classList.remove('on'); });
+    })();
   })();
 
   /* channel change between pages */
@@ -266,26 +294,40 @@
     show(tapes[0], true);
   })();
 
-  /* ---------- Polygraph needle: jumps while the pointer moves, settles to two still lines ---------- */
+  /* ---------- Polygraph needle: jumps while the pointer moves, settles on two still lines.
+     On the home page the lines are the cube's two counts: green is what Blender shows, pink what the engine loads. */
   $$('[data-needle]').forEach(function (box) {
-    var W = 600, H = 200, pen = $('.pen', box), ink = $('.ink', box), read = $('.read b', box), amp = calm ? 0 : 30, t = 0, on = false, lx = null, ly = null, settled = null;
+    var W = 600, pen = $('.pen', box), ink = $('.ink', box), read = $('.read b', box), pt = $('.pen-t', box), it = $('.ink-t', box),
+      Y = function (n) { return 216 - n * 176 / 24; }, ya = it ? Y(8) : 72, tb = it ? Y(24) : 132, yb = tb, n = 24,
+      amp = calm ? 0 : 30, t = 0, on = false, lx = null, ly = null, settled = null;
     function line(y0, ph) {
-      var d = '', a = Math.max(amp, 3);
-      for (var x = 30; x <= W - 30; x += 6) { var u = (x - 30) / (W - 60), env = Math.exp(-u * (amp > 3 ? 2.6 : 5.2)), y = y0 + a * 1.25 * Math.sin(u * 13 - t * 0.16 + ph) * env; d += (d ? 'L' : 'M') + x + ' ' + y.toFixed(1); }
+      var d = '', a = Math.max(amp, 3), x1 = it ? 540 : W - 30;
+      for (var x = 30; x <= x1; x += 6) { var u = (x - 30) / (x1 - 30), env = Math.exp(-u * (amp > 3 ? 2.6 : 5.2)), y = y0 + a * 1.25 * Math.sin(u * 13 - t * 0.16 + ph) * env; d += (d ? 'L' : 'M') + x + ' ' + y.toFixed(1); }
       return d;
     }
     function paint() {
-      pen.setAttribute('d', line(72, 0)); ink.setAttribute('d', line(132, 0.5));
-      var s = amp <= 3; if (s !== settled) { settled = s; read.textContent = s ? '= settled' : '≈ reading'; var w = workers.inspector; if (w) w.set(s ? { mood: 'happy', pose: 'arms' } : { mood: 'think', pose: 'phone' }, s ? 1800 : 0); }
+      pen.setAttribute('d', line(ya, 0)); ink.setAttribute('d', line(yb, 0.5));
+      if (it) { pt.setAttribute('y', (ya + 14).toFixed(1)); it.setAttribute('y', (yb + 14).toFixed(1)); }
+      var s = amp <= 3 && Math.abs(tb - yb) < 0.5;
+      if (s !== settled) { settled = s; read.textContent = s ? (it ? '= settled at ' + n : '= settled') : '≈ reading'; var w = workers.inspector; if (w) w.set(s ? { mood: 'happy', pose: 'arms' } : { mood: 'think', pose: 'phone' }, s ? 1800 : 0); }
     }
-    function tick() { if (!on) return; t++; amp *= 0.955; paint(); if (amp > 3) requestAnimationFrame(tick); else { amp = 0; on = false; paint(); } }
+    function tick() { if (!on) return; t++; amp *= 0.955; yb += (tb - yb) * 0.12; paint(); if (amp > 3 || Math.abs(tb - yb) > 0.5) requestAnimationFrame(tick); else { amp = 0; yb = tb; on = false; paint(); } }
     function kick(v) { if (calm) return; amp = Math.min(46, amp + v); if (!on) { on = true; requestAnimationFrame(tick); } }
     box.addEventListener('pointermove', function (e) { if (lx != null) kick(Math.min(9, (Math.abs(e.clientX - lx) + Math.abs(e.clientY - ly)) * 0.22)); lx = e.clientX; ly = e.clientY; });
     box.addEventListener('pointerleave', function () { lx = null; });
     box.addEventListener('click', function () { kick(40); });
+    box._set = function (v) { if (!it) return; n = v; tb = Y(v); box.classList.toggle('same', v === 8); if (calm) { yb = tb; settled = null; paint(); } else kick(24); };
     box._kick = kick; paint();
     if (!calm && 'IntersectionObserver' in window) new IntersectionObserver(function (es, ob) { if (es[0].isIntersecting) { kick(30); ob.disconnect(); } }, { threshold: 0.5 }).observe(box);
   });
+
+  /* The Polygraph part pins while you scroll through it. On a window too short to show it whole, it scrolls like a page instead. */
+  (function () {
+    var sec = document.getElementById('polygraph'), pin = sec && $('.pin', sec), tm = 0; if (!pin) return;
+    function fit() { sec.classList.remove('fit-off'); if (getComputedStyle(pin).position === 'sticky' && pin.scrollHeight > pin.clientHeight + 4) sec.classList.add('fit-off'); }
+    window.addEventListener('resize', function () { clearTimeout(tm); tm = setTimeout(fit, 200); });
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit); window.addEventListener('load', fit); fit();
+  })();
 
   /* fast scrolling rattles everyone */
   var sy = window.scrollY, st = 0;

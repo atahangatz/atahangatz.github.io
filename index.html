@@ -61,7 +61,7 @@
       <div class="hero-copy">
         <h1 class="sr">Duck Initiative</h1>
         <p class="tag">Add-ons, assets and games. <span class="split">Fresh off the tape.</span></p>
-        <p class="hero-news"><a href="#cube" data-after="Our first, Polygraph, is out now. ▶">Our first, Polygraph, is out now for free. Pro follows on December&nbsp;8. ▶</a></p>
+        <p class="hero-news"><a href="#polygraph" data-after="Our first, Polygraph, is out now. ▶">Our first, Polygraph, is out now for free. Pro follows on December&nbsp;8. ▶</a></p>
         <div class="cta">
           <a class="btn" href="#shelf">▶ Keep scrolling</a>
           <a class="btn ghost" href="waddle.html" data-ch>Sold at Waddle ▶</a>
@@ -107,51 +107,29 @@
     <template id="ch-pc"><span class="state rec">RECORDING</span><h3>PC games</h3><p>Bigger tapes take longer. This one is not ready to show.</p></template>
   </section>
 
-  <!-- 04: Polygraph. Scrolling disturbs the needle; stopping settles it -->
-  <section class="pg" id="polygraph" data-scene="POLYGRAPH">
+  <!-- 04: Polygraph. One cube, two counts. Scrolling shakes the needle; stopping settles it on the true number -->
+  <section class="pg" id="polygraph" data-scene="POLYGRAPH" aria-labelledby="pg-title">
     <div class="pin">
-      <div class="pg-grid">
-        <div>
-          <p class="eyebrow">Now playing · Blender add-on · at Waddle</p>
+      <div class="pg-grid pg-one" id="cube">
+        <div class="pg-copy">
+          <p class="eyebrow">Tape 01 · Blender add-on · at Waddle</p>
           <img class="logo" src="assets/brand/polygraph-logo-dark.svg" alt="Polygraph" width="599" height="105" loading="lazy" decoding="async">
-          <h2>Two lines that settle.</h2>
-          <p class="lede">A polygraph needle jumps when something is off and goes still when the answer is true. Keep scrolling and watch it jump. Stop, and it tells the truth.</p>
-          <a class="btn" href="#cube">What it does ▼</a>
+          <h2 id="pg-title">Blender says 8. <span>Your engine says 24.</span></h2>
+          <p>A default cube has 8 vertices in Blender. In glTF, Unity or Unreal it has 24, because each corner splits once for every face that meets it at a hard edge or a UV seam.</p>
+          <p>Polygraph works like its namesake: the needle settles on the true number. It counts what the engine will count, checks it against the budget for your platform and points at what to cut first.</p>
+          <p class="eds">Free shows you the problem. Pro helps you fix it and plan around it. Studio does the same for a team of five or ten.</p>
+          <p class="when" data-after="1.1 is out now for Blender 4.2 and later.">Free is out now for Blender 4.2 and later. Pro and Studio come out <b>December 8</b>.</p>
+          <div class="cta"><a class="btn" href="polygraph/">Read the guide ▶</a> <a class="btn ghost" href="polygraph/#editions">Compare editions</a></div>
         </div>
-        <div class="needle" data-needle>
-          <svg viewBox="0 0 600 200" role="img" aria-label="Two chart lines that wobble while you scroll and settle when you stop">
-            <path class="pen"/><path class="ink"/>
-          </svg>
-          <div class="read"><b>= settled</b><span>Scroll, move or click to disturb it</span></div>
-          <p class="meter" aria-hidden="true">= you stopped. It settles.</p>
-        </div>
-      </div>
-      <button data-worker="inspector" data-pose="arms" data-facing="left"></button>
-      <div class="prop bench" aria-hidden="true"><span>Needle lab</span></div>
-    </div>
-  </section>
-
-
-  <!-- 04b: what Polygraph is for, in one cube -->
-  <section class="pitch" id="cube" aria-labelledby="pg-title">
-    <div class="pitch-grid">
-      <div class="pitch-copy">
-        <p class="eyebrow">Tape 01 · Blender add-on</p>
-        <h2 id="pg-title">Blender says 8. <span>Your engine says 24.</span></h2>
-        <p>A default cube has 8 vertices in Blender. Send it to glTF, Unity or Unreal and it arrives with 24, because each corner splits once for every face that meets it at a hard edge or a UV seam.</p>
-        <p>Polygraph counts what the engine will count, checks the total against a budget for the platform you’re making for, and points at what to cut first.</p>
-        <p class="eds">Free shows you the problem. Pro helps you fix it and plan around it. Studio does the same for a team of five or ten.</p>
-        <p class="when" data-after="1.1 is out now for Blender 4.2 and later.">Free is out now for Blender 4.2 and later. Pro and Studio come out <b>December 8</b>.</p>
-        <div class="cta"><a class="btn" href="polygraph/">Read the guide ▶</a> <a class="btn ghost" href="polygraph/#editions">Compare editions</a></div>
-      </div>
-      <figure class="demo split" id="demo">
+        <figure class="demo split" id="demo">
         <fieldset class="engines"><legend>Count the cube as</legend>
           <label><input type="radio" name="engine" value="blender">Blender</label>
           <label><input type="radio" name="engine" value="glTF">glTF</label>
           <label><input type="radio" name="engine" value="Unity" checked>Unity</label>
           <label><input type="radio" name="engine" value="Unreal">Unreal</label>
         </fieldset>
-        <svg class="cube" viewBox="-129 -138 257 275" role="img" aria-labelledby="cube-cap">
+          <div class="lab">
+          <svg class="cube" viewBox="-129 -138 257 275" role="img" aria-labelledby="cube-cap">
 <polygon class="face" points="20.0,-21.5 102.7,-75.3 102.7,57.8 20.0,111.5"/>
 <polygon class="face" points="-20.0,-111.5 102.7,-75.3 20.0,-21.5 -102.7,-57.8"/>
 <polygon class="face" points="-102.7,-57.8 20.0,-21.5 20.0,111.5 -102.7,75.3"/>
@@ -176,13 +154,24 @@
 <g class="corner" transform="translate(102.7 -75.3)"><circle class="v" r="4.2"/><circle class="v extra" r="4.2" style="--dx:1.3px;--dy:-12.4px"/><circle class="v extra" r="4.2" style="--dx:12.2px;--dy:2.6px"/></g>
 <g class="corner" transform="translate(20.0 -21.5)"><circle class="v" r="4.2"/><circle class="v extra" r="4.2" style="--dx:-1.1px;--dy:-12.5px"/><circle class="v extra" r="4.2" style="--dx:12.5px;--dy:0.2px"/></g>
 </svg>
-        <div class="readout" aria-live="polite">
-          <div class="r main"><span id="vlabel">Vertices in Unity</span><span class="n" id="vcount">24</span></div>
-          <div class="r"><span>Triangles</span><span class="n">12</span></div>
-          <p class="cut" id="vnote">Hard edges and UV seams add 16 vertices: every corner is three corners now.</p>
-        </div>
-        <figcaption id="cube-cap">Blender’s default cube, counted the way each program counts it. Green dots are Blender’s vertices, red ones the copies an engine makes.</figcaption>
-      </figure>
+          <div class="needle" data-needle>
+            <svg viewBox="0 0 600 240" role="img" aria-label="Two chart lines. Green is the count Blender shows, pink is the count the engine loads. They shake while you scroll and settle on the true numbers when you stop.">
+              <path class="base" d="M30 222H560"/><path class="pen"/><path class="ink"/>
+              <text class="tag pen-t" x="574">8</text><text class="tag ink-t" x="574">24</text>
+            </svg>
+            <div class="read"><b>= settled</b><span>Scroll, move or click to shake it</span></div>
+          </div>
+          </div>
+          <div class="readout" aria-live="polite">
+            <div class="r main"><span id="vlabel">Vertices in Unity</span><span class="n" id="vcount">24</span></div>
+            <div class="r"><span>Triangles</span><span class="n">12</span></div>
+            <p class="cut" id="vnote">Hard edges and UV seams add 16 vertices: every corner is three corners now.</p>
+          </div>
+          <figcaption id="cube-cap">Blender’s default cube, counted the way each program counts it. Green is Blender’s count, on the cube and on the chart. Pink marks the copies an engine makes.</figcaption>
+        </figure>
+      </div>
+      <button data-worker="inspector" data-pose="arms" data-facing="left"></button>
+      <div class="prop bench" aria-hidden="true"><span>Needle lab</span></div>
     </div>
   </section>
 

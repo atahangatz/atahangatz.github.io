@@ -425,3 +425,55 @@ body[data-page="home"] .bar::after { opacity: .28; }
 .product .cta .btn { margin-top: 0; }
 @media (max-width: 900px) { .pg-does, .pg-eds, .pg-said { grid-template-columns: minmax(0, 1fr); } .pg-said { grid-template-rows: none; } .pg-said .tall, .pg-said .wide { grid-column: auto; grid-row: auto; } }
 .product .facts { padding-right: clamp(90px, 12vw, 170px); }
+
+/* ---------- Polygraph, one part: the needle charts the cube's two counts ---------- */
+.pg-one { max-width: 1240px; margin: 0 auto; }
+.pg-one .logo { width: clamp(170px, 16vw, 250px); margin-bottom: clamp(14px, 2vw, 22px); }
+.pg-one h2 { font: 900 clamp(30px, 3.7vw, 58px)/.98 var(--display); letter-spacing: -.03em; color: var(--yellow); margin-bottom: clamp(16px, 2vw, 24px); }
+.pg-one h2 span { display: block; color: var(--pg-ink); }
+.pg-copy p { font-size: clamp(15px, 1.15vw, 17px); line-height: 1.52; max-width: 36em; margin: 0 0 .8em; }
+.pg-copy .when { font-size: 14px; padding: 9px 12px; margin-top: 2px; }
+@media (min-width: 901px) { .pg-one { grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr); margin: 0 clamp(120px, 13vw, 210px) 0 auto; } }
+#polygraph.fit-off { height: auto; }
+#polygraph.fit-off .pin { position: static; height: auto; transform: none; padding-top: 110px; padding-bottom: 70px; }
+#polygraph.fit-off .pin::before { display: none; }
+#polygraph.fit-off .demo { opacity: 1; translate: none; }
+.pg-copy .eds { color: #CBC4E2; }
+.pg-copy .cta { display: flex; flex-wrap: wrap; gap: 14px; margin-top: clamp(16px, 2vw, 24px); }
+.pg-copy .cta .btn { margin-top: 0; }
+.pg .btn.ghost { background: transparent; color: var(--pg-ink); border-color: var(--pg-ink); box-shadow: none; }
+.pg .btn.ghost:hover { background: var(--pg-ink); color: var(--pg-paper); box-shadow: 5px 5px 0 var(--pg-pen); }
+.lab { display: grid; grid-template-columns: minmax(0, .78fr) minmax(0, 1.22fr); gap: clamp(12px, 2vw, 26px); align-items: center; margin: 16px 0 12px; }
+.lab .cube { margin: 0 auto; max-width: 210px; }
+.demo .needle { border: 0; padding: 0; }
+.demo .needle .read { margin-top: 6px; font-size: 13px; flex-wrap: wrap; }
+.needle .base { fill: none; stroke: rgba(236, 233, 245, .28); stroke-width: 2; stroke-dasharray: 2 8; }
+.needle .tag { font: 600 42px/1 var(--mono); text-anchor: middle; }
+.needle .pen-t { fill: var(--pg-pen); }
+.needle .ink-t { fill: #FF7A9C; transition: opacity .3s; }
+.needle.same .ink-t { opacity: 0; }
+.demo .needle .ink { stroke: #FF7A9C; }
+.demo:not(.split) .needle .ink { stroke: var(--pg-pen); }
+#polygraph .demo .needle { opacity: 1; }
+#polygraph .demo { --t: clamp(0, calc((var(--p) - .12) / .2), 1); opacity: var(--t); translate: 0 calc((1 - var(--t)) * 28px); }
+.demo .readout .cut { min-height: 0; }
+@media (max-width: 480px) { .lab { grid-template-columns: 1fr; } .lab .cube { max-width: 190px; } }
+@media (prefers-reduced-motion: reduce) { .needle .ink-t { transition: none; } }
+
+/* ---------- Newsletter note (home): same paper as the Polygraph note, comes in from the right once you reach the shop ---------- */
+.note.news { top: 150px; bottom: auto; left: auto; right: var(--pad); width: min(360px, calc(100vw - 2 * var(--pad))); min-width: 0; grid-template-columns: minmax(0, 1fr) auto; align-items: start; animation: none; translate: 130% 0; visibility: hidden; transition: translate .35s steps(6), visibility 0s .35s; }
+.note.news.on, .past-intro .note.news.on, .rail-min .note.news.on { translate: 0 0; visibility: visible; transition: translate .35s steps(6), visibility 0s; }
+.note.news label { display: block; margin: 6px 0 10px; font: 500 16px/1.3 var(--sans); }
+.note.news .row { display: flex; gap: 8px; }
+.note.news input[type="email"] { flex: 1 1 auto; min-width: 0; min-height: 44px; padding: 8px 10px; font: 500 15px/1.2 var(--sans); background: #fff; color: var(--water); border: 2px solid var(--pg-ink); border-radius: 0; }
+.note.news input[type="email"]::placeholder { color: #5A5578; }
+.note.news .btn { white-space: nowrap; min-height: 44px; padding: 8px 14px; font-size: 14px; background: var(--pg-ink); color: var(--pg-paper); border-color: var(--pg-ink); box-shadow: 4px 4px 0 var(--pg-pen); }
+.note.news .btn:hover { box-shadow: 6px 6px 0 var(--pg-pen); }
+.note.news input:focus-visible, .note.news .btn:focus-visible, .note.news .x:focus-visible { outline: 3px solid var(--yellow); outline-offset: 3px; }
+.note.news .fine { margin: 12px 0 0; font: 500 13px/1.45 var(--sans); font-style: normal; color: #CBC4E2; }
+.note.news .fine a { font: inherit; text-decoration: underline; color: var(--pg-ink); letter-spacing: 0; }
+@media (max-width: 760px) {
+  .note.news { top: 76px; left: var(--pad); right: var(--pad); width: auto; padding: 12px; translate: 0 -160%; box-shadow: 5px 5px 0 var(--pg-pen); }
+  .note.news label { font-size: 15px; margin: 3px 0 8px; }
+}
+@media (prefers-reduced-motion: reduce) { .note.news, .note.news.on { transition: none; } }
