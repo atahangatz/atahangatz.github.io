@@ -34,7 +34,7 @@
         '<button class="bar-btn bar-more" type="button" aria-expanded="false" aria-label="Waddle aisles">▾</button>' +
         '<div class="bar-menu"><a href="waddle.html" data-ch>The shop floor<small>WADDLE</small></a><hr>' +
           '<a href="addons.html" data-ch' + (page === 'addons' ? ' aria-current="page"' : '') + '>Add-ons<small>1 TAPE · 3 RECORDING</small></a>' +
-          '<a href="polygraph/">Polygraph guide<small>TAPE 01</small></a>' +
+          '<a class="sub" href="polygraph/">Polygraph<small>TAPE 01</small></a>' +
           '<span>Assets<small>RECORDING</small></span><span>Mobile<small>RECORDING</small></span></div></div>' +
       '</nav>');
     body.insertBefore(bar, body.firstChild);
