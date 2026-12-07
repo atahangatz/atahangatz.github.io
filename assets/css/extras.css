@@ -207,7 +207,7 @@ a.lk:hover svg, a.lk:focus-visible svg { filter: none; scale: 1.18; }
 .aisle.open .no, .aisle.open p { color: var(--water); }
 .aisle.open:hover { translate: -4px -4px; box-shadow: 14px 14px 0 var(--cyan); }
 .aisle.open .mini { display: flex; align-items: center; gap: 12px; padding: 12px 14px; background: var(--pg-paper); margin-top: 6px; }
-.aisle.open .mini img { height: 26px; width: auto; display: block; }
+.aisle.open .mini img { height: 50px; width: auto; display: block; }
 .aisle.shut { border-style: dashed; border-color: rgba(236, 235, 245, .4); }
 .aisle.shut h3 { color: var(--splash); }
 .aisle .tag { display: inline-block; padding: 8px 12px; background: var(--feet); color: var(--water); }
@@ -428,12 +428,12 @@ body[data-page="home"] .bar::after { opacity: .28; }
 
 /* ---------- Polygraph, one part: the needle charts the cube's two counts ---------- */
 .pg-one { max-width: 1240px; margin: 0 auto; }
-.pg-one .logo { width: clamp(170px, 16vw, 250px); margin-bottom: clamp(14px, 2vw, 22px); }
+.pg-one .logo { width: 170px; margin-bottom: 14px; }
 .pg-one h2 { font: 900 clamp(30px, 3.7vw, 58px)/.98 var(--display); letter-spacing: -.03em; color: var(--yellow); margin-bottom: clamp(16px, 2vw, 24px); }
 .pg-one h2 span { display: block; color: var(--pg-ink); }
 .pg-copy p { font-size: clamp(15px, 1.15vw, 17px); line-height: 1.52; max-width: 36em; margin: 0 0 .8em; }
 .pg-copy .when { font-size: 14px; padding: 9px 12px; margin-top: 2px; }
-@media (min-width: 901px) { .pg-one { grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr); margin: 0 clamp(120px, 13vw, 210px) 0 auto; } }
+@media (min-width: 901px) { .pg-one { grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr); margin: 0 max(clamp(120px, 13vw, 210px), calc((100% - 1240px) / 2)) 0 auto; } .pg-one .logo { width: clamp(135px, 11.8vw, 180px); margin-bottom: clamp(6px, .6vw, 10px); } }
 #polygraph.fit-off { height: auto; }
 #polygraph.fit-off .pin { position: static; height: auto; transform: none; padding-top: 110px; padding-bottom: 70px; }
 #polygraph.fit-off .pin::before { display: none; }
