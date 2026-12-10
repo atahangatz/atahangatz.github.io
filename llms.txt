@@ -39,6 +39,7 @@ All 32 budgets grouped by platform, each with its limits and the page they come 
 - [Polygraph guide](https://duckinitiative.com/polygraph/): installing it, every panel, engine counts, the 32 budgets and their sources, the 26 mesh checks, Where to Cut, What If, reports, the command line check and the Python API.
 - [Why Blender says 8 and Unity says 24](https://duckinitiative.com/polygraph/vertex-count/): why Unity, Unreal, Godot and glTF count more vertices than Blender, what splits a vertex (hard edges, UV seams, colours, mirrored UVs, material borders) and how to keep the count down.
 - [Polycount budgets by platform](https://duckinitiative.com/polygraph/budgets/): triangle, vertex and draw call limits for Meta Quest, VRChat, Roblox, Fortnite UEFN, visionOS, Second Life, The Sims 4 and more, each with its source and the date it was checked.
+- [Polycount budget sheet](https://duckinitiative.com/polygraph/budgets/sheet/): all 32 budgets on one page, free as a PDF or PNG with no email needed, updated when a platform changes a limit.
 - [Blender export error library](https://duckinitiative.com/polygraph/errors/): exact error messages from Unity, Unreal Engine, Roblox, VRChat, Second Life, glTF and Blender itself, each with what it means and a tested fix.
 - [Editions compared](https://duckinitiative.com/polygraph/#editions): what Free, Pro and Studio each include, feature by feature.
 - [Licence and terms](https://duckinitiative.com/polygraph/license/): the GPL code, what a purchase covers, how seats are counted, updates and the 2.0 upgrade.
@@ -131,7 +132,7 @@ The 15 errors people hit most, written in each language, with the tool's own tra
 
 ## Duck Initiative and Waddle
 
-- [Home](https://duckinitiative.com/): the studio, Polygraph in short, and the email sign-up for release news.
+- [Home](https://duckinitiative.com/): the studio, Polygraph in short, and the newsletter sign-up (one email a month at most).
 - [Blender add-ons](https://duckinitiative.com/addons.html): Polygraph's editions and prices, and the add-ons that are coming.
 - [Waddle](https://duckinitiative.com/waddle.html): the shop label. Add-ons are listed as "Waddle by Duck Initiative" on Blender Extensions, Gumroad and Superhive.
 

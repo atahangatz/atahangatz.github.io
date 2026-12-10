@@ -127,7 +127,7 @@
         '<input type="email" id="pop-email" name="email" required autocomplete="email" spellcheck="false" placeholder="you@example.com">' +
         '<input type="hidden" name="embed" value="1"><input type="hidden" name="utm_source" value="duckinitiative.com"><input type="hidden" name="utm_medium" value="website"><input type="hidden" name="utm_campaign" value="landing-popup">' +
         '<button class="btn" type="submit">Sign up</button></div></form>' +
-        '<p class="fine">Only release news and platform limit changes, a few times a year. <a href="#privacy">Where your address goes</a></p></div>' +
+        '<p class="fine">One email a month at most: limit changes, one scene we cut down, and release news. <a href="#privacy">Where your address goes</a></p></div>' +
         '<button class="x" type="button" aria-label="Close">✕</button>');
       pop.setAttribute('aria-label', 'Newsletter');
       body.appendChild(pop);
