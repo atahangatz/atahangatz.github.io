@@ -145,6 +145,7 @@ The 15 errors people hit most, written in each language, with the tool's own tra
 
 - [Instagram](https://www.instagram.com/duckinitiative/): @duckinitiative
 - [Threads](https://www.threads.com/@duckinitiative): @duckinitiative
+- [Facebook](https://www.facebook.com/duckinitiative): Duck Initiative
 - [TikTok](https://www.tiktok.com/@duckinitiative): @duckinitiative
 - [X](https://x.com/duck_initiative): @duck_initiative
 - [Bluesky](https://bsky.app/profile/duckinitiative.com): @duckinitiative.com
